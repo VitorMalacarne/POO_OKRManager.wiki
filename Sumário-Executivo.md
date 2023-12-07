@@ -30,7 +30,7 @@ Este software destina-se a indivíduos  que desejam implementar uma abordagem ba
 
 - **Linguagem de Programação:** C#
 - **Framework ORM:** Entity Framework Core (EF Core)
-- **Banco de Dados:** PostgreSql
+- **Banco de Dados:** MySql
 - **Plataforma de Desenvolvimento:** JetBrains Rider
 
 ## Conclusão
