@@ -10,14 +10,16 @@ O OKR Manager é um aplicativo de software desenvolvido em C# com o uso do Entit
 - Os usuários devem poder criar, visualizar, editar e excluir seus Objetivos pessoais.
 - Cada Objetivo deve permitir que o usuário defina um título, descrição, data de início e data de conclusão.
 - Os usuários devem poder associar resultados-chave a cada Objetivo.
+- A medida que os Resultados-Chave são todos concluídos, o Objetivo e marcado como concluído.
 
 **RF02:** Gerenciamento de Resultados-chave
-- Os usuários devem poder criar, visualizar, editar e excluir seus e Resultados-Chave para determinado Objetivos.
+- Os usuários devem poder criar, visualizar, editar e excluir seus  Resultados-Chave para determinado Objetivos.
 - Cada Resultado-chave deve permitir que o usuário defina um título, descrição, data de início e data de conclusão.
 - Deve ser possível marcar os Resultados-chave como concluídos à medida em que as metas são alcançadas.
 
 **RF03:** Operacionalização de Metas
 - Os usuários devem ter a capacidade de dividir cada Resultado-Chave em etapas ou tarefas menores.
+- Os usuários devem poder criar, visualizar, editar e excluir suas Sub-Tarefas para determinado Resultado-Chave.
 - Deve ser possível marcar as etapas ou tarefas como concluídas à medida que são realizadas.
 
 **RF03:** Acompanhamento de Progresso
